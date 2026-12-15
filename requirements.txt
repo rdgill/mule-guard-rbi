@@ -1,0 +1,13 @@
+numpy>=1.26.0
+pandas>=2.2.0
+pyarrow>=15.0.0
+networkx>=3.2.1
+scikit-learn>=1.4.0
+lightgbm>=4.3.0
+shap>=0.45.0
+mapie>=0.8.3
+streamlit>=1.35.0
+plotly>=5.20.0
+pyvis>=0.3.2
+fpdf2>=2.7.8
+pytest>=8.0.0

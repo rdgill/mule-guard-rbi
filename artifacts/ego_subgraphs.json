@@ -1,0 +1,2529 @@
+{
+  "ACC_005342": {
+    "nodes": [
+      {
+        "id": "ACC_003498",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 668,
+        "device_id": "DEV_003498",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006096",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "MIN_KYC_WALLET",
+        "vintage_days": 461,
+        "device_id": "DEV_006096",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006465",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 2993,
+        "device_id": "DEV_006465",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005355",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "CNRB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1287,
+        "device_id": "DEV_005355",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001580",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "CNRB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1087,
+        "device_id": "DEV_001580",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003105",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1864,
+        "device_id": "DEV_003105",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005331",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1355,
+        "device_id": "DEV_005331",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004500",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1689,
+        "device_id": "DEV_004500",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000596",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1228,
+        "device_id": "DEV_000596",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003261",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 550,
+        "device_id": "DEV_003261",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007273",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 686,
+        "device_id": "DEV_007273",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003263",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 2600,
+        "device_id": "DEV_003263",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000346",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 545,
+        "device_id": "DEV_000346",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007431",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2142,
+        "device_id": "DEV_007431",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002776",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 594,
+        "device_id": "DEV_002776",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000259",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 686,
+        "device_id": "DEV_000259",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003016",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "UTIB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 971,
+        "device_id": "DEV_003016",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005163",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 1541,
+        "device_id": "DEV_005163",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005353",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 474,
+        "device_id": "DEV_005353",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003340",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 753,
+        "device_id": "DEV_003340",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005825",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2657,
+        "device_id": "DEV_005825",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007571",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1774,
+        "device_id": "DEV_007571",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007284",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2400,
+        "device_id": "DEV_007284",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006118",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "UTIB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1774,
+        "device_id": "DEV_006118",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007960",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2970,
+        "device_id": "DEV_007960",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004680",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "UTIB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1668,
+        "device_id": "DEV_004680",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005882",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2507,
+        "device_id": "DEV_005882",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006927",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "ICIC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1914,
+        "device_id": "DEV_006927",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002117",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 216,
+        "device_id": "DEV_002117",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000079",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 792,
+        "device_id": "DEV_000079",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004840",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1842,
+        "device_id": "DEV_004840",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005341",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1808,
+        "device_id": "DEV_005341",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002190",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1526,
+        "device_id": "DEV_002190",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004601",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2151,
+        "device_id": "DEV_004601",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004378",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2460,
+        "device_id": "DEV_004378",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006898",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1675,
+        "device_id": "DEV_006898",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000419",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1728,
+        "device_id": "DEV_000419",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006176",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2061,
+        "device_id": "DEV_006176",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002201",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "ICIC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 589,
+        "device_id": "DEV_002201",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001103",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 303,
+        "device_id": "DEV_001103",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004861",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1255,
+        "device_id": "DEV_004861",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004782",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "CNRB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2005,
+        "device_id": "DEV_004782",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003719",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2001,
+        "device_id": "DEV_003719",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000602",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1440,
+        "device_id": "DEV_000602",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000917",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2504,
+        "device_id": "DEV_000917",
+        "is_center": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "ACC_006096",
+        "target": "ACC_007571",
+        "amount_inr": 1675.95,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_005331",
+        "target": "ACC_007571",
+        "amount_inr": 1441.0,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_005331",
+        "target": "ACC_004378",
+        "amount_inr": 1614.87,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_004500",
+        "target": "ACC_007571",
+        "amount_inr": 2348.6,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_003261",
+        "target": "ACC_007571",
+        "amount_inr": 553.93,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_003261",
+        "target": "ACC_006118",
+        "amount_inr": 344.16,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_005341",
+        "target": "ACC_006465",
+        "amount_inr": 1194.04,
+        "tx_count": 1,
+        "rail": "UPI_P2P",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_006898",
+        "target": "ACC_002201",
+        "amount_inr": 1626.91,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_002201",
+        "target": "ACC_000602",
+        "amount_inr": 21286.21,
+        "tx_count": 1,
+        "rail": "NEFT",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_003719",
+        "target": "ACC_007571",
+        "amount_inr": 1796.32,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      }
+    ]
+  },
+  "ACC_003785": {
+    "nodes": [
+      {
+        "id": "ACC_001742",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1412,
+        "device_id": "DEV_001742",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000121",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 139,
+        "device_id": "DEV_000121",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003696",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2974,
+        "device_id": "DEV_003696",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005115",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2380,
+        "device_id": "DEV_005115",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003516",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2602,
+        "device_id": "DEV_003516",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006054",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1824,
+        "device_id": "DEV_006054",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003084",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2708,
+        "device_id": "DEV_003084",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001192",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1422,
+        "device_id": "DEV_001192",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005137",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1005,
+        "device_id": "DEV_005137",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000451",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2134,
+        "device_id": "DEV_000451",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004756",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1279,
+        "device_id": "DEV_004756",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000994",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1533,
+        "device_id": "DEV_000994",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001152",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 857,
+        "device_id": "DEV_001152",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005767",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2411,
+        "device_id": "DEV_005767",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004477",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1029,
+        "device_id": "DEV_004477",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002022",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 925,
+        "device_id": "DEV_002022",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007808",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2363,
+        "device_id": "DEV_007808",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007604",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "CNRB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1125,
+        "device_id": "DEV_007604",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000252",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2010,
+        "device_id": "DEV_000252",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004522",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1988,
+        "device_id": "DEV_004522",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007362",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1558,
+        "device_id": "DEV_007362",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000197",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "UTIB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 616,
+        "device_id": "DEV_000197",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000681",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2778,
+        "device_id": "DEV_000681",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007528",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2031,
+        "device_id": "DEV_007528",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006262",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1779,
+        "device_id": "DEV_006262",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005415",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1640,
+        "device_id": "DEV_005415",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001073",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1447,
+        "device_id": "DEV_001073",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000533",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1271,
+        "device_id": "DEV_000533",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006563",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1253,
+        "device_id": "DEV_006563",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005783",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 588,
+        "device_id": "DEV_005783",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003751",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 881,
+        "device_id": "DEV_003751",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002419",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "BARB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 504,
+        "device_id": "DEV_002419",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007481",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2195,
+        "device_id": "DEV_007481",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005273",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 2418,
+        "device_id": "DEV_005273",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004829",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "ICIC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 858,
+        "device_id": "DEV_004829",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002367",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 945,
+        "device_id": "DEV_002367",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001016",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 643,
+        "device_id": "DEV_001016",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006457",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 595,
+        "device_id": "DEV_006457",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001099",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2731,
+        "device_id": "DEV_001099",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001263",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1507,
+        "device_id": "DEV_001263",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002643",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "ICIC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1279,
+        "device_id": "DEV_002643",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007238",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1877,
+        "device_id": "DEV_007238",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005055",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2122,
+        "device_id": "DEV_005055",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004387",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 610,
+        "device_id": "DEV_004387",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007342",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1984,
+        "device_id": "DEV_007342",
+        "is_center": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "ACC_000121",
+        "target": "ACC_006563",
+        "amount_inr": 819.06,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_003696",
+        "target": "ACC_007808",
+        "amount_inr": 1326.99,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_003084",
+        "target": "ACC_000451",
+        "amount_inr": 820.12,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_004756",
+        "target": "ACC_004829",
+        "amount_inr": 1520.66,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_007604",
+        "target": "ACC_005783",
+        "amount_inr": 19087.01,
+        "tx_count": 1,
+        "rail": "NEFT",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_000533",
+        "target": "ACC_007362",
+        "amount_inr": 1758.87,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_001016",
+        "target": "ACC_007342",
+        "amount_inr": 642.14,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      }
+    ]
+  },
+  "ACC_002706": {
+    "nodes": [
+      {
+        "id": "ACC_007521",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 392,
+        "device_id": "DEV_007521",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006377",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1595,
+        "device_id": "DEV_006377",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007038",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1897,
+        "device_id": "DEV_007038",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002941",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2703,
+        "device_id": "DEV_002941",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007392",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 668,
+        "device_id": "DEV_007392",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007135",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 128,
+        "device_id": "DEV_007135",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003004",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1020,
+        "device_id": "DEV_003004",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007304",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1755,
+        "device_id": "DEV_007304",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004213",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "MIN_KYC_WALLET",
+        "vintage_days": 1208,
+        "device_id": "DEV_004213",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003916",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "MIN_KYC_WALLET",
+        "vintage_days": 2281,
+        "device_id": "DEV_003916",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005774",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1636,
+        "device_id": "DEV_005774",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004322",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 873,
+        "device_id": "DEV_004322",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001119",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "CNRB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1070,
+        "device_id": "DEV_001119",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004621",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1820,
+        "device_id": "DEV_004621",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004122",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1733,
+        "device_id": "DEV_004122",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001151",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 422,
+        "device_id": "DEV_001151",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005803",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1527,
+        "device_id": "DEV_005803",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007958",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 461,
+        "device_id": "DEV_007958",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005162",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 156,
+        "device_id": "DEV_005162",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004522",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1988,
+        "device_id": "DEV_004522",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002331",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1446,
+        "device_id": "DEV_002331",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007673",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2879,
+        "device_id": "DEV_007673",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004220",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2467,
+        "device_id": "DEV_004220",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000549",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1556,
+        "device_id": "DEV_000549",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007284",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2400,
+        "device_id": "DEV_007284",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001639",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 2977,
+        "device_id": "DEV_001639",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000197",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "UTIB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 616,
+        "device_id": "DEV_000197",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005207",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "CNRB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1704,
+        "device_id": "DEV_005207",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004888",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "MIN_KYC_WALLET",
+        "vintage_days": 1151,
+        "device_id": "DEV_004888",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004470",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "BARB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2131,
+        "device_id": "DEV_004470",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003675",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "UTIB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2195,
+        "device_id": "DEV_003675",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000161",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1895,
+        "device_id": "DEV_000161",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005783",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 588,
+        "device_id": "DEV_005783",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005128",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "BARB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1721,
+        "device_id": "DEV_005128",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006632",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2483,
+        "device_id": "DEV_006632",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004731",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 965,
+        "device_id": "DEV_004731",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004988",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "CNRB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 491,
+        "device_id": "DEV_004988",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003758",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "ICIC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1464,
+        "device_id": "DEV_003758",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002643",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "ICIC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1279,
+        "device_id": "DEV_002643",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003449",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 2323,
+        "device_id": "DEV_003449",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005689",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1802,
+        "device_id": "DEV_005689",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001644",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 631,
+        "device_id": "DEV_001644",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002725",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 599,
+        "device_id": "DEV_002725",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000265",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2651,
+        "device_id": "DEV_000265",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006313",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 2221,
+        "device_id": "DEV_006313",
+        "is_center": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "ACC_004220",
+        "target": "ACC_003758",
+        "amount_inr": 2387.3,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_000549",
+        "target": "ACC_004322",
+        "amount_inr": 1016.07,
+        "tx_count": 1,
+        "rail": "UPI_P2P",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_005128",
+        "target": "ACC_004470",
+        "amount_inr": 23089.92,
+        "tx_count": 1,
+        "rail": "NEFT",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_001644",
+        "target": "ACC_005783",
+        "amount_inr": 2340.72,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_006313",
+        "target": "ACC_004621",
+        "amount_inr": 1959.55,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_006313",
+        "target": "ACC_004122",
+        "amount_inr": 2082.75,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      }
+    ]
+  },
+  "ACC_006357": {
+    "nodes": [
+      {
+        "id": "ACC_006087",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "MIN_KYC_WALLET",
+        "vintage_days": 1444,
+        "device_id": "DEV_006087",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005520",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 2030,
+        "device_id": "DEV_005520",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007038",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1897,
+        "device_id": "DEV_007038",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003089",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 783,
+        "device_id": "DEV_003089",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001889",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1133,
+        "device_id": "DEV_001889",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001690",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 968,
+        "device_id": "DEV_001690",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007399",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "MIN_KYC_WALLET",
+        "vintage_days": 2525,
+        "device_id": "DEV_007399",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006357",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2343,
+        "device_id": "DEV_006357",
+        "is_center": true
+      },
+      {
+        "id": "ACC_000865",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1703,
+        "device_id": "DEV_000865",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002218",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1802,
+        "device_id": "DEV_002218",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001759",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "UTIB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 825,
+        "device_id": "DEV_001759",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000451",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2134,
+        "device_id": "DEV_000451",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002376",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "UTIB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 583,
+        "device_id": "DEV_002376",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001371",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1081,
+        "device_id": "DEV_001371",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000753",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 466,
+        "device_id": "DEV_000753",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001152",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 857,
+        "device_id": "DEV_001152",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003184",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2351,
+        "device_id": "DEV_003184",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002979",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2338,
+        "device_id": "DEV_002979",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007808",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2363,
+        "device_id": "DEV_007808",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007284",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2400,
+        "device_id": "DEV_007284",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004354",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 640,
+        "device_id": "DEV_004354",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001252",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1727,
+        "device_id": "DEV_001252",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001427",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 2584,
+        "device_id": "DEV_001427",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002646",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 1060,
+        "device_id": "DEV_002646",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007155",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 908,
+        "device_id": "DEV_007155",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002349",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 198,
+        "device_id": "DEV_002349",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001727",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 602,
+        "device_id": "DEV_001727",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005732",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2591,
+        "device_id": "DEV_005732",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003675",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "UTIB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2195,
+        "device_id": "DEV_003675",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003191",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "MIN_KYC_WALLET",
+        "vintage_days": 418,
+        "device_id": "DEV_003191",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003718",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 539,
+        "device_id": "DEV_003718",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001263",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1507,
+        "device_id": "DEV_001263",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006164",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "BARB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2013,
+        "device_id": "DEV_006164",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004312",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 285,
+        "device_id": "DEV_004312",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002908",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2350,
+        "device_id": "DEV_002908",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001631",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "ICIC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2499,
+        "device_id": "DEV_001631",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006959",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "CNRB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2153,
+        "device_id": "DEV_006959",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001879",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1529,
+        "device_id": "DEV_001879",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000567",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 632,
+        "device_id": "DEV_000567",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006439",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 1764,
+        "device_id": "DEV_006439",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000441",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 238,
+        "device_id": "DEV_000441",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001945",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "CNRB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1423,
+        "device_id": "DEV_001945",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001413",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1772,
+        "device_id": "DEV_001413",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002019",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1946,
+        "device_id": "DEV_002019",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000626",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1658,
+        "device_id": "DEV_000626",
+        "is_center": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "ACC_006087",
+        "target": "ACC_001371",
+        "amount_inr": 560.69,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_005520",
+        "target": "ACC_006357",
+        "amount_inr": 1152.74,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_005520",
+        "target": "ACC_002908",
+        "amount_inr": 1984.65,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_001889",
+        "target": "ACC_001759",
+        "amount_inr": 2321.59,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_001690",
+        "target": "ACC_006357",
+        "amount_inr": 1386.07,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_007399",
+        "target": "ACC_006357",
+        "amount_inr": 2158.92,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_007399",
+        "target": "ACC_006959",
+        "amount_inr": 1859.87,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_001152",
+        "target": "ACC_006357",
+        "amount_inr": 126.9,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_001152",
+        "target": "ACC_002979",
+        "amount_inr": 706.27,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_003184",
+        "target": "ACC_006357",
+        "amount_inr": 1044.9,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_001427",
+        "target": "ACC_006357",
+        "amount_inr": 218.94,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_002646",
+        "target": "ACC_006357",
+        "amount_inr": 1581.9,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_002349",
+        "target": "ACC_001152",
+        "amount_inr": 1105.67,
+        "tx_count": 1,
+        "rail": "UPI_P2P",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_001727",
+        "target": "ACC_002218",
+        "amount_inr": 8884.29,
+        "tx_count": 1,
+        "rail": "NEFT",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_005732",
+        "target": "ACC_002218",
+        "amount_inr": 1956.89,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_004312",
+        "target": "ACC_001371",
+        "amount_inr": 277.51,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_000441",
+        "target": "ACC_003675",
+        "amount_inr": 1267.47,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      }
+    ]
+  },
+  "ACC_003658": {
+    "nodes": [
+      {
+        "id": "ACC_006011",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "MIN_KYC_WALLET",
+        "vintage_days": 190,
+        "device_id": "DEV_006011",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006276",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1541,
+        "device_id": "DEV_006276",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006744",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 2630,
+        "device_id": "DEV_006744",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006130",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1191,
+        "device_id": "DEV_006130",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005115",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2380,
+        "device_id": "DEV_005115",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007771",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "MIN_KYC_WALLET",
+        "vintage_days": 1726,
+        "device_id": "DEV_007771",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001480",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2670,
+        "device_id": "DEV_001480",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006530",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1773,
+        "device_id": "DEV_006530",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006010",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2220,
+        "device_id": "DEV_006010",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007331",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "BARB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1515,
+        "device_id": "DEV_007331",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004540",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 865,
+        "device_id": "DEV_004540",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002218",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1802,
+        "device_id": "DEV_002218",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005404",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 910,
+        "device_id": "DEV_005404",
+        "is_center": false
+      },
+      {
+        "id": "ACC_001759",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "UTIB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 825,
+        "device_id": "DEV_001759",
+        "is_center": false
+      },
+      {
+        "id": "ACC_007459",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 193,
+        "device_id": "DEV_007459",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002746",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 512,
+        "device_id": "DEV_002746",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000691",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2268,
+        "device_id": "DEV_000691",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006506",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "CNRB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2433,
+        "device_id": "DEV_006506",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005147",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 978,
+        "device_id": "DEV_005147",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004689",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1918,
+        "device_id": "DEV_004689",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006210",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 705,
+        "device_id": "DEV_006210",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003121",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 1185,
+        "device_id": "DEV_003121",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003590",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "HDFC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1830,
+        "device_id": "DEV_003590",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003131",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1675,
+        "device_id": "DEV_003131",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002716",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2586,
+        "device_id": "DEV_002716",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002700",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1855,
+        "device_id": "DEV_002700",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004729",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "SBIN",
+        "kyc_tier": "VIDEO_KYC",
+        "vintage_days": 1779,
+        "device_id": "DEV_004729",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003549",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1694,
+        "device_id": "DEV_003549",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005587",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "KKBK",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1194,
+        "device_id": "DEV_005587",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006254",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 2390,
+        "device_id": "DEV_006254",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006992",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1223,
+        "device_id": "DEV_006992",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004762",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "UTIB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1115,
+        "device_id": "DEV_004762",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005157",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "ICIC",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 2230,
+        "device_id": "DEV_005157",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005415",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "PUNB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1640,
+        "device_id": "DEV_005415",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003477",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 462,
+        "device_id": "DEV_003477",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003658",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "BARB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 731,
+        "device_id": "DEV_003658",
+        "is_center": true
+      },
+      {
+        "id": "ACC_001073",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "SBIN",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1447,
+        "device_id": "DEV_001073",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002806",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "BARB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 949,
+        "device_id": "DEV_002806",
+        "is_center": false
+      },
+      {
+        "id": "ACC_000895",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "BARB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 814,
+        "device_id": "DEV_000895",
+        "is_center": false
+      },
+      {
+        "id": "ACC_002360",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "UTIB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 298,
+        "device_id": "DEV_002360",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006563",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "PUNB",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 1253,
+        "device_id": "DEV_006563",
+        "is_center": false
+      },
+      {
+        "id": "ACC_005783",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "HDFC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 588,
+        "device_id": "DEV_005783",
+        "is_center": false
+      },
+      {
+        "id": "ACC_003177",
+        "archetype": "RETAIL_NORMAL",
+        "bank_code": "CNRB",
+        "kyc_tier": "FULL_KYC_AADHAAR",
+        "vintage_days": 1659,
+        "device_id": "DEV_003177",
+        "is_center": false
+      },
+      {
+        "id": "ACC_004829",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "ICIC",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 858,
+        "device_id": "DEV_004829",
+        "is_center": false
+      },
+      {
+        "id": "ACC_006059",
+        "archetype": "MSME_MERCHANT",
+        "bank_code": "KKBK",
+        "kyc_tier": "MSME_GST_VERIFIED",
+        "vintage_days": 964,
+        "device_id": "DEV_006059",
+        "is_center": false
+      }
+    ],
+    "edges": [
+      {
+        "source": "ACC_006130",
+        "target": "ACC_000691",
+        "amount_inr": 344.47,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_007771",
+        "target": "ACC_000691",
+        "amount_inr": 527.36,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_001480",
+        "target": "ACC_003658",
+        "amount_inr": 698.86,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_006530",
+        "target": "ACC_007331",
+        "amount_inr": 2368.22,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_006530",
+        "target": "ACC_003658",
+        "amount_inr": 1476.12,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_007331",
+        "target": "ACC_006563",
+        "amount_inr": 15011.51,
+        "tx_count": 1,
+        "rail": "NEFT",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_005404",
+        "target": "ACC_000691",
+        "amount_inr": 1963.27,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_007459",
+        "target": "ACC_000691",
+        "amount_inr": 249.78,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_002746",
+        "target": "ACC_004689",
+        "amount_inr": 469.66,
+        "tx_count": 1,
+        "rail": "UPI_P2P",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_004689",
+        "target": "ACC_003658",
+        "amount_inr": 1461.31,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_006210",
+        "target": "ACC_003658",
+        "amount_inr": 2094.29,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_006210",
+        "target": "ACC_002218",
+        "amount_inr": 1024.33,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_003121",
+        "target": "ACC_000691",
+        "amount_inr": 1886.42,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_004729",
+        "target": "ACC_003658",
+        "amount_inr": 990.16,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_005587",
+        "target": "ACC_001480",
+        "amount_inr": 379.61,
+        "tx_count": 1,
+        "rail": "UPI_P2P",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_005157",
+        "target": "ACC_000691",
+        "amount_inr": 2231.18,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_003658",
+        "target": "ACC_000691",
+        "amount_inr": 20873.82,
+        "tx_count": 1,
+        "rail": "NEFT",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_002806",
+        "target": "ACC_005415",
+        "amount_inr": 233.78,
+        "tx_count": 1,
+        "rail": "IMPS",
+        "is_fraud": 0
+      },
+      {
+        "source": "ACC_002806",
+        "target": "ACC_003658",
+        "amount_inr": 1123.14,
+        "tx_count": 1,
+        "rail": "UPI_MERCHANT_QR",
+        "is_fraud": 0
+      }
+    ]
+  }
+}

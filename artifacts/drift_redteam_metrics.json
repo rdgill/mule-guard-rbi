@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-30 20:03:13",
+  "model_id": "MULEGUARD_HYBRID_LGBM_V1_ASYM",
+  "max_psi": 0.7931,
+  "kill_switch_recommendation": "TRIGGER FALLBACK",
+  "drift_monitor": [
+    {
+      "feature": "src_passthrough_amt_ratio",
+      "psi": 0.7931,
+      "ks_stat": 0.2801,
+      "ks_pvalue": 0.0,
+      "status": "CRITICAL_DRIFT (Trigger Kill-Switch)"
+    },
+    {
+      "feature": "src_pagerank",
+      "psi": 0.1771,
+      "ks_stat": 0.142,
+      "ks_pvalue": 0.0,
+      "status": "MODERATE_DRIFT (Monitor)"
+    },
+    {
+      "feature": "src_fan_out_in_ratio_24h",
+      "psi": 0.0017,
+      "ks_stat": 0.0172,
+      "ks_pvalue": 0.0,
+      "status": "STABLE"
+    },
+    {
+      "feature": "amount_inr",
+      "psi": 0.0003,
+      "ks_stat": 0.0051,
+      "ks_pvalue": 0.111608,
+      "status": "STABLE"
+    },
+    {
+      "feature": "src_secs_since_last_in",
+      "psi": 0.0003,
+      "ks_stat": 0.0058,
+      "ks_pvalue": 0.048554,
+      "status": "STABLE"
+    },
+    {
+      "feature": "dst_smurf_cnt_1h",
+      "psi": 0.0,
+      "ks_stat": 0.0002,
+      "ks_pvalue": 1.0,
+      "status": "STABLE"
+    },
+    {
+      "feature": "src_device_shared_accounts",
+      "psi": 0.0,
+      "ks_stat": 0.0006,
+      "ks_pvalue": 1.0,
+      "status": "STABLE"
+    }
+  ],
+  "adversarial_evasion": [
+    {
+      "scenario": "L0: Baseline (Unperturbed)",
+      "severity": 0.0,
+      "pr_auc": 0.9318,
+      "recall_at_0_50": 60.42,
+      "recall_at_0_10": 100.0
+    },
+    {
+      "scenario": "L1: Mild Timing Jitter",
+      "severity": 0.25,
+      "pr_auc": 0.9315,
+      "recall_at_0_50": 60.42,
+      "recall_at_0_10": 100.0
+    },
+    {
+      "scenario": "L2: Smurfing Split + Delay",
+      "severity": 0.5,
+      "pr_auc": 0.9294,
+      "recall_at_0_50": 60.42,
+      "recall_at_0_10": 98.96
+    },
+    {
+      "scenario": "L3: Device Rotation + Mimicry",
+      "severity": 0.75,
+      "pr_auc": 0.7661,
+      "recall_at_0_50": 29.17,
+      "recall_at_0_10": 65.62
+    },
+    {
+      "scenario": "L4: Full Adaptive Evasion",
+      "severity": 1.0,
+      "pr_auc": 0.7264,
+      "recall_at_0_50": 29.17,
+      "recall_at_0_10": 58.33
+    }
+  ]
+}

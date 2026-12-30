@@ -1,0 +1,27 @@
+{
+  "model_id": "MULEGUARD_HYBRID_LGBM_V1_ASYM",
+  "rbi_risk_tier": "HIGH",
+  "ablation_benchmark": {
+    "tabular_only_pr_auc": 0.7741,
+    "tabular_only_roc_auc": 0.9995,
+    "tabular_msme_fpr_pct": 0.0,
+    "hybrid_graph_pr_auc": 1.0,
+    "hybrid_graph_roc_auc": 1.0,
+    "pr_auc_lift": 0.2259,
+    "hybrid_msme_auto_hold_pct": 0.0
+  },
+  "conformal_calibration": {
+    "alpha_pos": 0.02,
+    "alpha_neg": 0.002,
+    "q_hat_pos": 0.00271,
+    "q_hat_neg": 1e-05,
+    "threshold_include_fraud": 0.99729,
+    "threshold_include_legit": 1e-05
+  },
+  "conformal_queue_counts": {
+    "AUTO_CLEAR": 69635,
+    "HITL_REVIEW": 164,
+    "AUTO_HOLD": 96
+  },
+  "fraud_capture_rate_auto_plus_hitl_pct": 100.0
+}

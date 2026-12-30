@@ -5,14 +5,15 @@
 [![Model](https://img.shields.io/badge/Model-LightGBM%20%2B%20NetworkX-green.svg)]()
 [![XAI](https://img.shields.io/badge/XAI-SHAP%20%2B%20Split--Conformal-orange.svg)]()
 [![Governance](https://img.shields.io/badge/Alignment-RBI%20MRM%20%26%20RAAI%20(Dec%202026)-red.svg)]()
+[![Streamlit](https://img.shields.io/badge/UI-Streamlit%20Community%20Cloud-FF4B4B.svg)](https://share.streamlit.io/)
 
-> **Independent Personal Research Project** built on 100% synthetic Indian UPI/IMPS payment data to bridge domain-driven BFSI fraud risk leadership with applied AI engineering and regulatory governance.
+> **Independent Personal Research Project** built on 100% synthetic Indian UPI/IMPS payment data to bridge domain-driven BFSI fraud risk leadership with applied AI engineering and regulatory governance (USD MS-AAI Capstone).
 
 ---
 
 ## Executive Summary
 
-Most banking fraud models fail in production for two reasons: they evaluate transactions as isolated tabular rows, and they treat governance as an afterthought.
+Most banking fraud models fail in production for two reasons: they evaluate transactions as isolated tabular rows (missing multi-hop mule layering networks), and they treat governance as an afterthought (creating false-positive freezes on genuine customers and alert fatigue for investigators).
 
 **`MuleGuard-RBI`** addresses both by pairing **causal sliding-window graph features** (`NetworkX`) with **gradient boosting (`LightGBM`)**, **local `SHAP` reason codes**, and **Asymmetric Mondrian Split-Conformal Prediction**. Every escalated alert is mathematically bounded to prevent investigator alert fatigue while protecting high-velocity genuine MSME/kirana merchants from false-positive account freezes—aligned with the **Reserve Bank of India’s December 2026 Model Risk Management (MRM) and Responsible AI (RAAI) frameworks**.
 
@@ -22,61 +23,89 @@ Most banking fraud models fail in production for two reasons: they evaluate tran
 
 ```text
 Synthetic UPI/IMPS Simulator (src/data_generator.py)
-   │  30-day multi-hop mule rings + high-velocity MSME/kirana edge cases
+   │  30-day multi-hop mule rings + high-velocity MSME/kirana hard negatives
    ▼
 Causal Temporal Graph Engine (src/graph_engine.py)
-   │  Strict point-in-time sliding windows (τ <= t) | Cached 2-hop ego subgraphs
+   │  Strict point-in-time sliding windows (τ <= t) | 2-hop ego subgraphs (src/build_ego_subgraphs.py)
    ▼
 Hybrid Model & Conformal Governance (src/model_governance.py)
    │  Tabular Baseline vs. Hybrid Graph + LGBM | Asymmetric Split-Conformal Triage | Local SHAP
    ▼
 Explainable Investigator Workbench (app.py — Streamlit + Plotly)
-   │  4 Executive Tabs: Triage Queue | 2-Hop Graph & SHAP | Override/Bias Log | MRM Kill-Switch Card
+   │  4 Executive Tabs: Triage Queue | Live/Cached 2-Hop Graph & SHAP | Override Log | MRM Card & Kill-Switch
    ▼
-Drift & Red-Team Validation (Planned — src/drift_redteam.py)
-      PSI/KS Concept Drift | Adversarial Smurfing Evasion | PDF MRM Audit Dossier
+Drift & Red-Team Validation Suite (src/drift_redteam.py)
+      PSI/KS Covariate Drift | Adversarial Smurfing & Device-Rotation Stress Test | MRM Audit Dossier
 ```
 
 ---
 
-## Latest Validation Results (Asymmetric Conformal Calibration)
+## Key Validation Results
 
-Evaluated on a strict **chronological hold-out test split** (Days 26–30, $N = 69,895$ transactions) after calibrating on Days 21–25:
+### 1. Ablation & Asymmetric Conformal Calibration (Hold-Out Test: Days 26–30, $N = 69,895$)
 
-| Metric | Tabular-Only Baseline | Hybrid Graph + LGBM (Patched) | Governance Impact |
+| Metric | Tabular-Only Baseline | Hybrid Graph + LGBM | Governance Impact |
 | :--- | :---: | :---: | :--- |
 | **PR-AUC** | `0.7741` | **`1.0000`**\* | `+0.2259` lift from causal graph topology |
 | **ROC-AUC** | `0.9995` | **`1.0000`**\* | Clean ranking separation across payment rails |
 | **Genuine MSME Auto-Hold** | `0.00%` | **`0.00%`** | Zero kirana merchant freeze friction |
 | **Total Fraud Capture Rate** | — | **`100.00%`** | Across `AUTO_HOLD` + `HITL_REVIEW` |
 
-### Conformal Triage Calibration Fix (Before vs. After)
+#### Conformal Triage Calibration Fix (Before vs. After)
 
 | Conformal Queue | Before (Symmetric $\alpha = 0.05$) | After (Asymmetric $\alpha_{\text{pos}}=0.02, \alpha_{\text{neg}}=0.002$) | Status |
 | :--- | :---: | :---: | :--- |
 | **`AUTO_CLEAR`** | `0` (`0.00%`) | **`69,635` (`99.63%`)** | Normal & MSME flow cleared |
 | **`HITL_REVIEW`** | `69,844` (`99.93%`) | **`164` (`0.23%`)** | Bounded analyst queue (prevents alert fatigue) |
 | **`AUTO_HOLD`** | `51` (`0.07%`) | **`96` (`0.14%`)** | High-certainty mule rings isolated |
-| **Sample `Prob: 1.000` Tx** | `HITL_REVIEW` *(miscalibrated)* | **`AUTO_HOLD`** (`TXN_00421961`) | Quantile saturation resolved |
 
-*\*Methodological Note (Synthetic Separability Caveat):* Because real Indian banking transaction graphs are protected under the DPDP Act and core-banking silos, this prototype uses a synthetic UPI/IMPS typology simulator modeled on IBM AML structural motifs. A `1.0000` hold-out PR-AUC reflects **clean synthetic separability**, not expected production performance. Adversarial evasion and noise stress-testing are scheduled next in `src/drift_redteam.py`.
+*\*Methodological Note (Synthetic Separability Caveat):* Because real Indian banking transaction graphs are protected under the DPDP Act and core-banking silos, this prototype uses a synthetic UPI/IMPS typology simulator modeled on IBM AML structural motifs. A `1.0000` hold-out PR-AUC reflects **clean synthetic separability**, not expected production performance. Adversarial evasion and drift stress-testing are detailed below.
 
 ---
 
-## Day-by-Day Build Roadmap & Progress
+### 2. Week 5: Covariate Drift Monitoring (PSI & KS Test)
 
-| Day | Milestone | Key Deliverable / Artifact | Status |
+Comparing the Training baseline (Days 1–20) against the Test window (Days 26–30) flagged cumulative temporal drift on graph ratios while transaction-level signals remained stable:
+
+| Feature | PSI | KS Stat | p-value | Status |
+| :--- | ---: | ---: | ---: | :--- |
+| `src_passthrough_amt_ratio` | `0.7931` | `0.2801` | `0.000000` | **CRITICAL_DRIFT (Trigger Kill-Switch)** |
+| `src_pagerank` | `0.1771` | `0.1420` | `0.000000` | MODERATE_DRIFT (Monitor) |
+| `src_fan_out_in_ratio_24h` | `0.0017` | `0.0172` | `0.000000` | STABLE |
+| `amount_inr` | `0.0003` | `0.0051` | `0.111608` | STABLE |
+| `src_secs_since_last_in` | `0.0003` | `0.0058` | `0.048554` | STABLE |
+| `dst_smurf_cnt_1h` | `0.0000` | `0.0002` | `1.000000` | STABLE |
+| `src_device_shared_accounts` | `0.0000` | `0.0006` | `1.000000` | STABLE |
+
+![Covariate Drift PSI Report](docs/images/drift_psi_report.png)
+
+---
+
+### 3. Week 5: Adversarial Evasion Stress Test
+
+Simulated escalating mule evasion tactics (slower pass-through dwell times, split smurfing, and rotated device IDs) to observe realistic degradation curves beyond synthetic separability:
+
+| Scenario | Severity | PR-AUC | Recall @ $p \ge 0.50$ | Recall @ $p \ge 0.10$ |
+| :--- | :---: | :---: | :---: | :---: |
+| **L0: Baseline (Unperturbed)** | `0.00` | `0.9318` | `60.42%` | `100.00%` |
+| **L1: Mild Timing Jitter** | `0.25` | `0.9315` | `60.42%` | `100.00%` |
+| **L2: Smurfing Split + Delay** | `0.50` | `0.9294` | `60.42%` | `98.96%` |
+| **L3: Device Rotation + Mimicry** | `0.75` | `0.7661` | `29.17%` | `65.62%` |
+| **L4: Full Adaptive Evasion** | `1.00` | **`0.7264`** | **`29.17%`** | **`58.33%`** |
+
+![Adversarial Evasion Curve](docs/images/adversarial_evasion_curve.png)
+
+---
+
+## Completed Build Roadmap
+
+| Phase | Milestone | Key Deliverable / Artifact | Status |
 | :--- | :--- | :--- | :---: |
-| **Day 1** | Repository Setup & Governance Charter | Initialized `github.com/rdgill/mule-guard-rbi` and drafted RBI Model Inventory Card (`docs/MODEL_INVENTORY_CARD.md`). | ✅ Completed |
-| **Day 2** | Synthetic Indian UPI/IMPS Simulator | Built `src/data_generator.py` generating multi-hop mule rings, shared devices, and high-velocity MSME/kirana hard negatives. | ✅ Completed |
-| **Day 3** | Causal Temporal Graph Engine | Built `src/graph_engine.py` computing leakage-free sliding-window features ($\tau \le t$) and caching 2-hop ego subgraphs (`ego_subgraphs.json`). | ✅ Completed |
-| **Day 4** | Hybrid Model, Ablation & Initial Calibration | Built `src/model_governance.py` with Tabular vs. Graph benchmarking, local SHAP reason codes, and symmetric split-conformal triage. | ✅ Completed |
-| **Day 5** | Second-Line MRM Calibration Patch | Diagnosed `q_hat_neg = 1.0` outlier saturation (`HITL_REVIEW: 69,844`), patched asymmetric Mondrian calibration (`alpha_pos=0.02`, `alpha_neg=0.002`), and verified clean queue routing. | ✅ Completed |
-| **Day 6** | Interactive Investigator Workbench | Built `app.py` (Streamlit + Plotly) with 4 tabs: Conformal Triage Queue, 2-Hop Graph & SHAP XAI, Analyst Override Log, and Kill-Switch Fallback Card. | ✅ Completed |
-| **Day 7** | Benchmark Visuals & Artifact Hygiene | Consolidate `artifacts/`, generate PR-Curve & Global SHAP plots (`docs/images/`), and log final Day 5 numbers in `docs/MODEL_INVENTORY_CARD.md`. | ⏳ Next |
-| **Day 8** | Concept Drift & Adversarial Red-Teaming | Build `src/drift_redteam.py` — PSI/KS drift checks, smurfing/slow-hop evasion stress tests (injecting realistic noise), and kill-switch trigger validation. | ⏳ Planned |
-| **Day 9** | Automated MRM Audit Dossier | Extend `src/drift_redteam.py` to export a structured PDF/HTML MRM validation dossier mapped to RBI Dec 2026 & BAIGIF controls. | ⏳ Planned |
-| **Day 10** | Cloud Deployment & Final Polish | Deploy `app.py` to Streamlit Community Cloud (zero-cost tier), verify end-to-end UX, and finalize USD MS-AAI Capstone presentation deck. | ⏳ Planned |
+| **Week 1** | Data & Governance Charter | `src/data_generator.py`, `docs/MODEL_INVENTORY_CARD.md` | ✅ Completed |
+| **Week 2** | Causal Temporal Graph Engine | `src/graph_engine.py`, `artifacts/features_temporal.parquet` | ✅ Completed |
+| **Week 3** | Hybrid Model & Asymmetric Conformal Triage | `src/model_governance.py`, `artifacts/scored_test_alerts.parquet` | ✅ Completed |
+| **Week 4** | Explainable Investigator Workbench | `app.py` (4 tabs, live + cached 2-hop ego graphs, Kill-Switch), `src/build_ego_subgraphs.py` | ✅ Completed |
+| **Week 5** | Drift, Red-Teaming & MRM Dossier | `src/drift_redteam.py`, `docs/MRM_AUDIT_DOSSIER.md`, `docs/images/*.png` | ✅ Completed |
 
 ---
 
@@ -84,14 +113,29 @@ Evaluated on a strict **chronological hold-out test split** (Days 26–30, $N = 
 
 ```text
 mule-guard-rbi/
-├── app.py                        # Streamlit Explainable Investigator Workbench (4 executive tabs)
+├── app.py                              # Streamlit Explainable Investigator Workbench (4 tabs)
+├── requirements.txt                    # Python dependencies for local & Streamlit Cloud
 ├── docs/
-│   └── MODEL_INVENTORY_CARD.md   # RBI MRM Dec 2026 Model Inventory & Governance Card
+│   ├── MODEL_INVENTORY_CARD.md         # RBI MRM Dec 2026 Model Inventory Card
+│   ├── MRM_AUDIT_DOSSIER.md            # Automated Week 5 Second-Line MRM Audit Dossier
+│   └── images/
+│       ├── drift_psi_report.png        # PSI covariate drift monitor plot
+│       └── adversarial_evasion_curve.png
 ├── src/
-│   ├── data_generator.py         # Synthetic Indian UPI/IMPS typology simulator
-│   ├── graph_engine.py           # Causal sliding-window graph features & 2-hop ego caching
-│   └── model_governance.py       # Hybrid LightGBM, asymmetric conformal triage & local SHAP
-├── artifacts/                    # Pre-computed parquet/json/pkl outputs for sub-second UI load
+│   ├── data_generator.py               # Synthetic Indian UPI/IMPS typology simulator
+│   ├── graph_engine.py                 # Causal sliding-window graph feature extractor
+│   ├── model_governance.py             # Hybrid LightGBM, conformal triage & local SHAP
+│   ├── build_ego_subgraphs.py          # Rebuilds 413 2-hop ego subgraphs for UI caching
+│   └── drift_redteam.py                # PSI/KS drift, adversarial stress test & dossier export
+├── artifacts/                          # Single consolidated folder for parquet/json/pkl artifacts
+│   ├── accounts.parquet
+│   ├── transactions.parquet
+│   ├── features_temporal.parquet
+│   ├── hybrid_lgbm.pkl
+│   ├── scored_test_alerts.parquet
+│   ├── governance_metrics.json
+│   ├── drift_redteam_metrics.json
+│   └── ego_subgraphs.json
 └── README.md
 ```
 
@@ -100,18 +144,20 @@ mule-guard-rbi/
 ## Quickstart (Local Verification)
 
 ```bash
-# 1. Generate synthetic data (Days 1-30)
-python src/data_generator.py
+# 1. Install dependencies
+pip install -r requirements.txt
 
-# 2. Extract causal temporal graph features & cache 2-hop subgraphs
-python src/graph_engine.py
+# 2. (Optional) Regenerate 2-hop ego subgraphs for all AUTO_HOLD / HITL_REVIEW accounts
+python src/build_ego_subgraphs.py
 
-# 3. Train Hybrid LGBM, run asymmetric conformal calibration & compute SHAP
-python src/model_governance.py
+# 3. Run Week 5 PSI/KS Drift Monitor, Adversarial Stress Test & Audit Dossier
+python src/drift_redteam.py
 
-# 4. Launch the interactive Investigator Workbench
+# 4. Launch the Explainable Investigator Workbench
 streamlit run app.py
 ```
+
+*Note: `app.py` uses a hybrid graph lookup—reading pre-cached subgraphs from `artifacts/ego_subgraphs.json` for instant rendering, automatically invalidating cache via file modification timestamps (`st_mtime`), and slicing 2-hop neighborhoods directly from `artifacts/transactions.parquet` on the fly for any uncached account.*
 
 ---
 
